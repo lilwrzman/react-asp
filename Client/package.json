@@ -1,0 +1,31 @@
+{
+  "name": "react-asp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "vite build --config vite.config.server.mts --watch",
+    "dev:client": "vite build --config vite.config.client.mts --watch",
+    "build": "npm run build:server && npm run build:client",
+    "build:server": "vite build --config vite.config.server.mts",
+    "build:client": "vite build --config vite.config.client.mts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/react": "^17.0.88",
+    "@types/react-dom": "^17.0.26",
+    "@vitejs/plugin-react": "^5.0.3",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "tailwindcss": "^4.1.13"
+  }
+}

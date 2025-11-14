@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "User Page";
+    var name = ViewData["Name"];
+}
+
+<div>
+
+<p>Not from React</p>
+@Html.React("UserPage", new { name = name }, clientOnly: true)
+@Html.React("Card", new { data = "" }, clientOnly: true)
+
+@section scripts {
+    @Html.ReactInitJavaScript()
+}
+
+</div>
